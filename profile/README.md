@@ -25,9 +25,7 @@ Here are some of our live products and active repositories:
 
 | Status | Product | Description | Repository |
 | :---: | :--- | :--- | :--- |
-| 🟢 | **[Notedown Pro](#)** | A friction-free markdown editor that syncs perfectly with your cognitive flow. | [`build-infinity-8/notedown-pro`](#) |
-| 🟡 | **[ColorSync Gen](#)** | Generate accessible, aesthetic neo-brutalist palettes with single-click exports. | [`build-infinity-8/colorsync`](#) |
-| 🟣 | **[ZapFlow Tracker](#)** | Automate your daily habits silently without the visual clutter. | [`build-infinity-8/zapflow`](#) |
+| 🟢 | **[infinity V Cam](#)** | A virtual camera app | [`build-infinity-8`](#) |
 
 ---
 
@@ -36,8 +34,6 @@ Here are some of our live products and active repositories:
 We build what the community asks for. Here is what is currently cooking in the lab based on your upvotes:
 
 *   **AI Resume Roaster:** *In Research Phase* 🔬
-*   **Minimalist Pomodoro CLI:** *Prototyping* 🏗️
-*   **Open-Source Boilerplate:** *Planning* 📝
 
 ---
 
