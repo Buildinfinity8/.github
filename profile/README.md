@@ -1,6 +1,6 @@
 <div align="center">
   
-# ♾️ Omnori
+# Omnori
 **Building Products With No End.**
 
 [![Website](https://img.shields.io/badge/Website-Live-818cf8?style=for-the-badge&logo=vercel)](https://yourwebsite.com)
